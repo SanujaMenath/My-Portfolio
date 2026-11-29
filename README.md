@@ -1,11 +1,14 @@
 # My Portfolio
 
-Personal portfolio website of [Sanuja Menath](https://github.com/sanujamenath) - Full-Stack Developer & UI/UX Designer.
+**Live Portfolio:** [https://my-portfolio-sanujamenath.netlify.app/](https://my-portfolio-sanujamenath.netlify.app/)
+
+Personal portfolio website of [Sanuja Menath](https://github.com/sanujamenath) — Full-Stack Developer & UI/UX Designer.
 
 ## Features
 
 - Responsive single-page design with dark/light mode
 - Animated skill bars with scroll-triggered animation
+- Certifications showcase with clickable credential verification links
 - Project showcase with tag-based technology display
 - Contact form with EmailJS integration and inline validation
 - Smooth scrolling and scrollspy active link highlighting
